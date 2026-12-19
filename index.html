@@ -3,46 +3,106 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gumbloom Support</title>
+<title>Gumbloom: cozy gummy color puzzle game for iPhone</title>
+<meta name="description" content="Pour layers of syrup, mix new colors and make gummy bears, hearts and stars. 120 relaxing puzzle levels and a candy shop to decorate. No lives, no timers.">
+<link rel="canonical" href="https://gumbloom.github.io/">
+<link rel="alternate" hreflang="en" href="https://gumbloom.github.io/">
+<link rel="alternate" hreflang="tr" href="https://gumbloom.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://gumbloom.github.io/">
+<link rel="icon" href="/img/icon.png"><link rel="apple-touch-icon" href="/img/icon.png">
+<meta name="theme-color" content="#b7d9ae">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gumbloom">
+<meta property="og:title" content="Gumbloom: cozy gummy color puzzle game for iPhone">
+<meta property="og:description" content="Pour layers of syrup, mix new colors and make gummy bears, hearts and stars. 120 relaxing puzzle levels and a candy shop to decorate. No lives, no timers.">
+<meta property="og:url" content="https://gumbloom.github.io/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://gumbloom.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["MobileApplication", "VideoGame"], "name": "Gumbloom: Gummy Pour Puzzle", "alternateName": "Gumbloom", "description": "Pour layers of syrup, mix new colors and make gummy bears, hearts and stars. 120 relaxing puzzle levels and a candy shop to decorate. No lives, no timers.", "url": "https://gumbloom.github.io/", "image": "https://gumbloom.github.io/img/share.jpg", "inLanguage": "en", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "genre": "Puzzle", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <style>
-  :root { --ink: #6B4E3D; --bg: #FFF4E6; --accent: #C92A4B; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 32px; }
-  hr { border: 0; border-top: 2px solid #F4D8DD; margin: 48px 0; }
-  a { color: var(--accent); }
+:root{--ink:#4a3226;--soft:#6b4e3d;--cream:#fff4e6;--mint:#b7d9ae;--mint-l:#c6e2bd;--mint-d:#93bf8d;--berry:#c92a4b;
+--round:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold","Nunito",system-ui,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img,video{display:block;max-width:100%}h1,h2,h3,p,dl,dd,figure,fieldset{margin:0}
+h1,h2,h3,dt{font-family:var(--round);font-weight:800;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(1.75rem,1.3rem + 2vw,2.6rem);letter-spacing:-.01em}
+a{color:var(--berry)}:focus-visible{outline:3px solid var(--berry);outline-offset:3px;border-radius:6px}
+.in{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+.hero{background:var(--mint);position:relative}
+.lang{position:absolute;top:.9rem;right:1rem;z-index:1;padding:.5rem 1.1rem;border-radius:99px;background:var(--cream);color:var(--ink);font:800 .9375rem/1.5 var(--round);text-decoration:none}
+.brand{display:block;color:var(--berry);font-size:.62em;margin-bottom:.35em}
+.hero img{width:100%;height:clamp(17rem,48vh,32rem);object-fit:cover;object-position:center bottom}
+.door{width:min(100% - 2rem,46rem);margin:0 auto;padding:1.5rem 0 3rem}
+.door>div{background:var(--mint-l);border:4px solid var(--mint-d);border-radius:1.75rem;padding:clamp(1.5rem,4vw,2.5rem);text-align:center}
+h1{font-size:clamp(2rem,1.3rem + 3.2vw,3.4rem);letter-spacing:-.015em}
+.lead{margin:1rem auto 0;max-width:36rem}
+.cta{display:inline-block;margin-top:1.5rem;padding:.8rem 1.6rem;border-radius:99px;font:800 1.0625rem var(--round);text-decoration:none}
+a.cta{background:var(--berry);color:#fff}span.cta{background:var(--cream);color:var(--ink)}
+.free{margin-top:.6rem;font-size:.9375rem}
+section{padding-block:clamp(3.5rem,8vw,6rem)}
+.play{display:grid;gap:3rem;align-items:center}
+.play p{margin-top:1rem;max-width:34rem}
+.phone{width:min(100%,17.5rem);margin-inline:auto;border:9px solid #3b2419;border-radius:2.6rem;overflow:hidden;background:#3b2419}
+.phone video,.phone img{width:100%;height:auto;border-radius:2rem}
+.play h3{margin-top:2.25rem;font-size:1.3rem}
+.mix{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.mix li{display:flex;align-items:center;gap:.5rem}
+.mix i{width:1.9rem;height:1.9rem;border-radius:50% 50% 46% 46%;box-shadow:inset .25rem .3rem 0 rgba(255,255,255,.45),inset 0 -.2rem 0 rgba(0,0,0,.08);flex:none}
+.mix b{font-weight:400;margin-left:.4rem}
+.kit{background:#fff;padding-bottom:0}
+.kit .in{text-align:center}.kit p{margin:1rem auto 0;max-width:38rem}
+fieldset{border:0;padding:0;margin:1.5rem 0 2rem;display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem}
+.kit input{position:absolute;opacity:0}
+.kit label{cursor:pointer;padding:.6rem 1.4rem;border-radius:99px;border:3px solid var(--mint-d);font:800 1rem var(--round);min-height:44px}
+.kit input:checked+label{background:var(--ink);border-color:var(--ink);color:#fff}
+.kit input:focus-visible+label{outline:3px solid var(--berry);outline-offset:3px}
+.room{position:relative;aspect-ratio:24/11;max-height:40rem;width:100%;overflow:hidden}
+.room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;opacity:0;transition:opacity .35s}
+.kit:has(#s0:checked) .r0,.kit:has(#s1:checked) .r1,.kit:has(#s2:checked) .r2{opacity:1}
+.shots{display:grid;gap:3rem 2rem;margin-top:2.5rem}
+.shots figure{text-align:center}.shots h3{margin-top:1.25rem;font-size:1.3rem}.shots p{margin:.35rem auto 0;max-width:19rem}
+.facts{background:var(--mint-l)}
+dl{display:grid;gap:1.75rem 3rem;margin-top:2rem}dt{font-size:1.15rem}dd{margin-top:.35rem;max-width:32rem}
+footer{padding:2rem 0 3rem;font-size:.9375rem}
+footer .in{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;align-items:center}
+footer a{padding:.5rem 0}footer span{margin-right:auto}
+@media(max-width:40rem){.room{aspect-ratio:4/3}}
+@media(min-width:44rem){.shots{grid-template-columns:repeat(3,1fr)}dl{grid-template-columns:1fr 1fr}}
+@media(min-width:52rem){.play{grid-template-columns:1.25fr 1fr}}
+@media(prefers-reduced-motion:reduce){.room img{transition:none}}
 </style>
 </head>
 <body>
 <main>
-<h1>Gumbloom Support</h1>
-<p>Questions, problems or ideas? Write to
-<a href="mailto:yucelcelikdev@outlook.com">yucelcelikdev@outlook.com</a>.
-Please mention your device and the level number.</p>
-<h2>I bought "Remove ads" but still see ads</h2>
-<p>Open Settings (the gear on the shop screen) and tap "Restore purchases". The purchase removes
-the full-screen ads between levels. Reward videos only play when you choose to watch them.</p>
-<h2>I'm stuck on a level</h2>
-<p>Undo a few moves, add an empty jar or restart. Every level can be solved.</p>
-<h2>Where is my progress stored?</h2>
-<p>Only on your device. Deleting the app also deletes your progress.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-<hr>
-<section lang="tr">
-<h1>Gumbloom Destek</h1>
-<p>Soru, sorun ya da önerin mi var?
-<a href="mailto:yucelcelikdev@outlook.com">yucelcelikdev@outlook.com</a> adresine yaz.
-Cihazını ve bölüm numarasını da eklersen yardımcı olur.</p>
-<h2>"Reklamları kaldır"ı aldım ama reklam görüyorum</h2>
-<p>Ayarlar'ı aç (dükkân ekranındaki dişli) ve "Satın alımları geri yükle"ye dokun. Satın alma, bölüm
-aralarındaki tam ekran reklamları kaldırır. Ödüllü videolar yalnızca sen izlemek istersen açılır.</p>
-<h2>Bir bölümde takıldım</h2>
-<p>Birkaç hamle geri al, boş kap ekle ya da bölümü yeniden başlat. Her bölüm çözülebilir.</p>
-<h2>İlerlemem nerede saklanıyor?</h2>
-<p>Yalnızca cihazında. Uygulamayı silersen ilerlemen de silinir.</p>
-<p><a href="privacy.html">Gizlilik politikası</a></p>
-</section>
+<div class="hero">
+<a class="lang" href="/tr/" hreflang="tr" lang="tr">Türkçe</a>
+<picture><source media="(max-width: 40rem)" srcset="/img/hero-small.jpg"><img src="/img/hero.jpg" width="2400" height="852" fetchpriority="high" alt="A jar of layered rainbow gummy syrup on a candy shop counter, surrounded by gummy bears, hearts and stars"></picture>
+<div class="door"><div>
+<h1><span class="brand">Gumbloom</span> Pour the syrup. Make the gummies.</h1>
+<p class="lead">Gumbloom is a cozy color puzzle for iPhone. Every order is a little riddle in syrup, and every level you finish helps you decorate your own candy shop.</p>
+<span class="cta">Coming soon to the App Store</span>
+<p class="free">Free to play, with ads</p>
+</div></div>
+</div>
+<section><div class="in play">
+<div><h2>Tap a jar, tap a mold</h2><p>Your customers want their gummies in a certain order of colors. Pour the syrup layers from the jars into the molds, bottom layer first, and watch them set into bears, hearts, stars and worms.</p><p>It starts out simple. Then the jars fill up, some get lids that hide what is underneath, and master orders give you a limited number of moves.</p>
+<h3>No orange? Mix some.</h3><ul class="mix"><li><i style="background:#ff4d6d"></i>+<i style="background:#ffc93c"></i>=<i style="background:#ff8c42"></i><b>red + yellow = orange</b></li><li><i style="background:#ffc93c"></i>+<i style="background:#4d96ff"></i>=<i style="background:#7ed957"></i><b>yellow + blue = green</b></li><li><i style="background:#ff4d6d"></i>+<i style="background:#4d96ff"></i>=<i style="background:#a66cff"></i><b>red + blue = purple</b></li></ul></div>
+<div class="phone"><video src="/img/gumbloom.mp4" poster="/img/poster.jpg" width="590" height="1278" muted loop playsinline controls preload="none" aria-label="Gameplay video: pouring syrup, decorating the kitchen and shaking the toy jar"></video></div>
+</div></section>
+<section class="kit"><div class="in"><h2>Decorate it your way</h2><p>Finished levels earn stars, and stars pay for the shop window and the kitchen behind it. Every piece comes in three styles. Try them on:</p>
+<fieldset aria-label="Kitchen style"><span><input type="radio" name="style" id="s0"><label for="s0" style="display:inline-block">Wood</label></span><span><input type="radio" name="style" id="s1" checked><label for="s1" style="display:inline-block">Pastel</label></span><span><input type="radio" name="style" id="s2"><label for="s2" style="display:inline-block">Retro</label></span></fieldset></div>
+<div class="room"><img class="r0" src="/img/kitchen-0.jpg" width="1600" height="734" loading="lazy" alt="The Gumbloom kitchen in Wood style"><img class="r1" src="/img/kitchen-1.jpg" width="1600" height="734" loading="lazy" alt="The Gumbloom kitchen in Pastel style"><img class="r2" src="/img/kitchen-2.jpg" width="1600" height="734" loading="lazy" alt="The Gumbloom kitchen in Retro style"></div></section>
+<section><div class="in"><h2>More to do between orders</h2><div class="shots"><figure><div class="phone"><img src="/img/en-3.jpg" width="600" height="1304" loading="lazy" alt="Screenshot of the decorated candy shop"></div><h3>Open up your shop</h3><p>Counter, shelves, sign and lamps: 24 decorating tasks in all.</p></figure><figure><div class="phone"><img src="/img/en-5.jpg" width="600" height="1304" loading="lazy" alt="Screenshot of the gummy sticker album"></div><h3>Fill the album</h3><p>Make each shape in each flavor to collect 24 gummy stickers.</p></figure><figure><div class="phone"><img src="/img/en-6.jpg" width="600" height="1304" loading="lazy" alt="Screenshot of the toy jar full of gummies"></div><h3>Shake the toy jar</h3><p>The gummies you made land here. Give your phone a shake.</p></figure></div></div></section>
+<section class="facts"><div class="in"><h2>Good to know</h2><dl><div><dt>Are there lives or timers?</dt><dd>No. Play at your own pace and stop whenever you like. You can undo moves or restart a level at any time.</dd></div><div><dt>Can every level be solved?</dt><dd>Yes. All 120 levels were checked to be solvable, and there is a new daily order every day.</dd></div><div><dt>Does it work offline?</dt><dd>Yes, the whole game can be played without a connection.</dd></div><div><dt>What does it cost?</dt><dd>Gumbloom is free and contains ads. A one-time purchase removes the full-screen ads between levels. Optional reward videos stay available.</dd></div><div><dt>Which devices and languages?</dt><dd>iPhone, in 11 languages including English, Turkish, Spanish, German, French, Japanese and Korean.</dd></div></dl></div></section>
 </main>
+<footer><div class="in"><span>© 2026 Gumbloom</span><a href="/support.html">Support</a><a href="/privacy.html">Privacy policy</a><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></div></footer>
+<script>
+const v=document.querySelector('video');
+if(v&&'IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)
+ new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.4}).observe(v);
+</script>
 </body>
 </html>
